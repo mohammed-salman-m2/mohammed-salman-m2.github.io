@@ -1,4 +1,4 @@
-<img src="assets/readme-banner.jpg" width="100%" alt="banner"/>
+<img src="assets/og-image.png" width="100%" alt="Mohammed Salman — IT Support Engineer"/>
 
 <div align="center">
 
